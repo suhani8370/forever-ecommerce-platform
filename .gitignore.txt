@@ -1,0 +1,15 @@
+# Environment files
+.env
+backend/.env
+frontend/.env
+admin/.env
+
+# Node modules
+node_modules
+
+# Logs
+npm-debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
